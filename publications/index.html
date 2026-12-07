@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <base href="/" />
+  <script>(function(){var p=location.pathname,c=p.replace(/\/index\.html$/,"/");if(c!==p)history.replaceState(null,"",c+location.search+location.hash);})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publications | Getamesay Haile Dagnaw</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231d4ed8'/%3E%3Cstop offset='1' stop-color='%230f766e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='26'%3EGD%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Complete peer-reviewed journal articles, IEEE conference proceedings, and preprints by Getamesay Haile Dagnaw with live Google Scholar metrics (citations, h-index, i10-index)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="publications">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <div class="page-header">
+      <span class="section-eyebrow">Synced with Google Scholar</span>
+      <h1>Publications &amp; Citation Metrics</h1>
+      <p>
+        Peer-reviewed journal articles, conference papers, and preprints, grouped by venue type with live Google Scholar metrics, yearly citation counts, and BibTeX export.
+      </p>
+    </div>
+
+    <!-- Live Google Scholar Dashboard + Clickable Yearly Chart -->
+    <section id="scholarDashboardHost" aria-label="Google Scholar Metrics Dashboard"></section>
+
+    <!-- Category Tabs, Topic Pills, Search & Sort Controls -->
+    <section class="pub-controls-stack" aria-label="Filter Publications">
+      <div class="pub-controls">
+        <div class="filter-tabs" role="tablist">
+          <button class="filter-tab active" type="button" data-category="all">
+            All <span class="tab-count" id="count-all">0</span>
+          </button>
+          <button class="filter-tab" type="button" data-category="journal">
+            Journal Articles <span class="tab-count" id="count-journal">0</span>
+          </button>
+          <button class="filter-tab" type="button" data-category="conference">
+            Conference Papers <span class="tab-count" id="count-conference">0</span>
+          </button>
+          <button class="filter-tab" type="button" data-category="preprint">
+            Preprints <span class="tab-count" id="count-preprint">0</span>
+          </button>
+        </div>
+
+        <div class="search-controls">
+          <input
+            type="search"
+            id="pubSearch"
+            class="input-field"
+            placeholder="Search papers... (press /)"
+            aria-label="Search publications"
+          />
+          <select id="yearFilter" class="select-field" aria-label="Filter by year">
+            <option value="all">All Years</option>
+          </select>
+          <select id="sortSelect" class="select-field" aria-label="Sort publications">
+            <option value="year">Sort: Newest First</option>
+            <option value="citations">Sort: Most Cited</option>
+            <option value="title">Sort: Title (A–Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+        <div class="topic-bar" id="topicBar"></div>
+        <span id="filterSummary" style="font-family:var(--font-mono); font-size:0.77rem; color:var(--ink-muted);"></span>
+      </div>
+    </section>
+
+    <!-- Grouped Publication Lists -->
+    <div id="publicationsContainer"></div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/publications.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+name: Sync Google Scholar Publications
+
+on:
+  schedule:
+    - cron: "0 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch Google Scholar metrics and publications
+        run: python3 scripts/fetch_scholar.py
+
+      - name: Commit updated publications
+        run: |
+          git config user.name "Getamesay Haile Dagnaw"
+          git config user.email "getamesay0923@gmail.com"
+          if ! git diff --quiet data/publications.json; then
+            git add data/publications.json
+            git commit -m "Update Google Scholar publications and metrics"
+            git push
+          else
+            echo "No updates to publications.json"
+          fi

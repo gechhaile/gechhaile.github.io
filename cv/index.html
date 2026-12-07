@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <base href="/" />
+  <script>(function(){var p=location.pathname,c=p.replace(/\/index\.html$/,"/");if(c!==p)history.replaceState(null,"",c+location.search+location.hash);})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curriculum Vitae | Getamesay Haile Dagnaw</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231d4ed8'/%3E%3Cstop offset='1' stop-color='%230f766e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='26'%3EGD%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Curriculum Vitae (PDF) and full academic record of Getamesay Haile Dagnaw, Ph.D. Candidate in Artificial Intelligence at Griffith University." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="cv">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <div class="page-header">
+      <span class="section-eyebrow">CV</span>
+      <h1>Curriculum Vitae</h1>
+      <p>
+        View or download the full PDF CV below, or browse education, teaching, grants, service, skills, and referees in the summary tabs.
+      </p>
+    </div>
+
+    <!-- PDF Action Bar -->
+    <section class="cv-toolbar" aria-label="CV PDF Controls">
+      <div>
+        <div style="font-weight:600; color:var(--ink);">Full Academic Curriculum Vitae (PDF)</div>
+        <div id="cvStatusText" style="font-size:0.83rem; color:var(--ink-muted); margin-top:3px;">Loading compiled PDF...</div>
+      </div>
+      <div style="display:flex; gap:9px; flex-wrap:wrap;">
+        <a class="btn btn-primary btn-sm" id="downloadCvBtn" href="assets/cv/Getamesay_Haile_Dagnaw_CV.pdf" download>Download PDF</a>
+        <a class="btn btn-secondary btn-sm" id="openCvBtn" href="assets/cv/Getamesay_Haile_Dagnaw_CV.pdf" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+        <button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print Summary</button>
+      </div>
+    </section>
+
+    <!-- Embedded PDF Viewer -->
+    <section class="cv-viewer-shell" id="cvViewerShell" aria-label="CV PDF Viewer"></section>
+
+    <!-- Interactive Structured Academic Dossier -->
+    <section class="section reveal" aria-label="Interactive Academic Summary">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Interactive Overview</span>
+          <h2>Structured CV Highlights</h2>
+        </div>
+        <a href="/publications/" style="font-size:0.9rem; font-weight:600;">Publications &amp; Metrics &rarr;</a>
+      </div>
+
+      <div class="card">
+        <div class="tab-bar" role="tablist" id="cvTabs">
+          <button type="button" class="tab-btn active" data-tab="edu-exp">Education &amp; Appointments</button>
+          <button type="button" class="tab-btn" data-tab="teaching">Teaching &amp; Cisco</button>
+          <button type="button" class="tab-btn" data-tab="grants-service">Grants &amp; Service</button>
+          <button type="button" class="tab-btn" data-tab="skills">Technical Skills</button>
+          <button type="button" class="tab-btn" data-tab="referees">Academic Referees</button>
+        </div>
+
+        <div class="tab-panel active" id="cv-panel-edu-exp">
+          <div class="grid-2">
+            <div>
+              <h3 style="margin-bottom:16px;">Education</h3>
+              <div class="timeline" id="cvEducation"></div>
+            </div>
+            <div>
+              <h3 style="margin-bottom:16px;">Research &amp; Teaching Appointments</h3>
+              <div class="timeline" id="cvAppointments"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="cv-panel-teaching">
+          <div class="grid-2">
+            <div>
+              <h3 style="margin-bottom:14px;">Teaching Qualifications &amp; Cisco Academy</h3>
+              <div class="timeline" id="cvTeachingQuals"></div>
+            </div>
+            <div>
+              <h3 style="margin-bottom:14px;">Courses Coordinated &amp; Taught</h3>
+              <div class="tag-row" style="margin-top:8px;">
+                <span class="chip">1013ICT Mathematics for Computer Science (Griffith)</span>
+                <span class="chip">Computer Networking</span>
+                <span class="chip">Cybersecurity</span>
+                <span class="chip">Network Simulation &amp; Modelling</span>
+                <span class="chip">Operating Systems</span>
+                <span class="chip">Systems Analysis &amp; Design</span>
+                <span class="chip">Fundamentals of Programming</span>
+                <span class="chip">Cisco Packet Tracer / NS2 / OMNeT++ Labs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="cv-panel-grants-service">
+          <div class="grid-2">
+            <div>
+              <h3 style="margin-bottom:14px;">Grants, Fellowships &amp; Scholarships</h3>
+              <div class="timeline" id="cvGrants"></div>
+            </div>
+            <div>
+              <h3 style="margin-bottom:14px;">Academic Service, Supervision &amp; Governance</h3>
+              <div class="timeline" id="cvService"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="cv-panel-skills">
+          <div class="grid-3" id="cvSkills"></div>
+        </div>
+
+        <div class="tab-panel" id="cv-panel-referees">
+          <div class="grid-3" id="cvReferees"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/cv.js"></script>
+</body>
+</html>

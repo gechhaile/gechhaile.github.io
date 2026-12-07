@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <base href="/" />
+  <script>(function(){var p=location.pathname,c=p.replace(/\/index\.html$/,"/");if(c!==p)history.replaceState(null,"",c+location.search+location.hash);})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Getamesay Haile Dagnaw | AI &amp; Medical Imaging Researcher</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231d4ed8'/%3E%3Cstop offset='1' stop-color='%230f766e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='26'%3EGD%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Academic homepage of Getamesay Haile Dagnaw, Ph.D. Candidate in Artificial Intelligence at Griffith University (AI4Health Lab), working on computer vision, medical image analysis, deep learning, and explainable AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="about">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <!-- Interactive Hero with Subtle Concept-Graph Canvas -->
+    <section class="hero-shell" aria-label="About Me">
+      <canvas class="hero-canvas" id="heroGraphCanvas" aria-hidden="true"></canvas>
+      <div class="hero-grid">
+        <aside class="profile-sidebar">
+          <div class="avatar-ring">
+            <div class="avatar-wrap" id="avatarWrap">
+              <img
+                id="avatarImg"
+                src="https://avatars.githubusercontent.com/u/24895632?v=4"
+                alt="Getamesay Haile Dagnaw"
+                onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='flex';"
+              />
+              <span class="avatar-fallback" id="avatarFallback" style="display:none;">GD</span>
+            </div>
+          </div>
+          <div class="status-pill"><span class="status-dot"></span>Open to Postdoc, Teaching &amp; Research Collaborations</div>
+          <div class="affiliation-badge" id="profileAffiliation">AI4Health Lab · Griffith University</div>
+          <div class="location-text" id="profileLocation">Southport, Gold Coast, QLD, Australia</div>
+          <div class="profile-links" id="profileLinks"></div>
+        </aside>
+
+        <div>
+          <span class="section-eyebrow">About Me</span>
+          <h1 id="profileName">Getamesay Haile Dagnaw</h1>
+          <p class="hero-role" id="profileRole">Ph.D. Candidate in Artificial Intelligence · Computer Vision, Medical Imaging &amp; Deep Learning Researcher</p>
+          <div class="hero-bio" id="profileBio"></div>
+
+          <div class="hero-focus-tags" aria-label="Core research topics">
+            <a class="focus-link-pill" href="/publications/?topic=xai">Explainable AI</a>
+            <a class="focus-link-pill" href="/publications/?topic=medical">Medical Image Analysis</a>
+            <a class="focus-link-pill" href="/publications/?topic=multimodal">Computer Vision &amp; ViTs</a>
+            <a class="focus-link-pill" href="/publications/?topic=multimodal">Multimodal Learning</a>
+            <a class="focus-link-pill" href="/publications/?topic=applied">Applied Deep Learning</a>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/publications/">Explore Publications</a>
+            <a class="btn btn-secondary" href="/cv/">View &amp; Download CV (PDF)</a>
+            <a class="btn btn-secondary" id="heroScholarBtn" href="https://scholar.google.com/citations?user=hysM12MAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar &#8599;</a>
+            <button class="btn btn-secondary" type="button" id="heroCopyEmailBtn">Copy Email</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Interactive Google Scholar Dashboard (Bar & Cumulative Curve) -->
+    <section class="reveal" id="homeScholarDashboard" aria-label="Google Scholar Research Impact"></section>
+
+    <!-- Interactive Research Interests with Live Paper Counts -->
+    <section class="section reveal" aria-labelledby="interests-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Research Areas · Click Any Card to Filter Papers</span>
+          <h2 id="interests-heading">Research Interests</h2>
+        </div>
+        <a href="/research/" style="font-size:0.9rem; font-weight:600;">Explore Research Projects &rarr;</a>
+      </div>
+      <div class="grid-2" id="interestsGrid"></div>
+    </section>
+
+    <!-- Featured Publications: Direct Live from Google Scholar -->
+    <section class="section reveal" aria-labelledby="selected-pubs-heading">
+      <div class="section-header">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:6px;">
+            <span class="section-eyebrow" style="margin:0;">Direct from Google Scholar</span>
+            <a class="live-scholar-pill" id="liveScholarPill" href="https://scholar.google.com/citations?user=hysM12MAAAAJ&hl=en" target="_blank" rel="noopener">
+              user=hysM12MAAAAJ &#8599;
+            </a>
+          </div>
+          <h2 id="selected-pubs-heading">Featured Publications</h2>
+        </div>
+
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <div class="period-toggle" role="tablist" id="homePubTabs" aria-label="Google Scholar publication view">
+            <button type="button" class="period-btn active" data-home-pub="featured">Q1 &amp; CORE A</button>
+            <button type="button" class="period-btn" data-home-pub="cited">Most Cited</button>
+            <button type="button" class="period-btn" data-home-pub="journal">Journals</button>
+            <button type="button" class="period-btn" data-home-pub="conference">Conferences</button>
+          </div>
+          <a href="/publications/" style="font-size:0.88rem; font-weight:600;">All 20 Papers &rarr;</a>
+        </div>
+      </div>
+      <div class="pub-list" id="featuredPubsList"></div>
+    </section>
+
+    <!-- Interactive Background Tabs + Recent News -->
+    <section class="section reveal" aria-label="Experience, Education, Grants and News">
+      <div class="grid-2" style="align-items:start;">
+        <div class="card">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 style="margin-bottom:14px;">Experience &amp; Education</h2>
+
+          <div class="tab-bar" role="tablist" id="homeDossierTabs">
+            <button type="button" class="tab-btn active" data-tab="appointments">Appointments</button>
+            <button type="button" class="tab-btn" data-tab="education">Education</button>
+            <button type="button" class="tab-btn" data-tab="grants">Grants</button>
+            <button type="button" class="tab-btn" data-tab="teaching">Cisco &amp; Certs</button>
+          </div>
+
+          <div class="tab-panel active" id="panel-appointments">
+            <div class="timeline" id="homeAppointments"></div>
+          </div>
+          <div class="tab-panel" id="panel-education">
+            <div class="timeline" id="homeEducation"></div>
+          </div>
+          <div class="tab-panel" id="panel-grants">
+            <div class="timeline" id="homeGrants"></div>
+          </div>
+          <div class="tab-panel" id="panel-teaching">
+            <div class="timeline" id="homeTeachingCerts"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="section-eyebrow">Updates</span>
+          <h2 style="margin-bottom:18px;">Recent News &amp; Milestones</h2>
+          <ul class="news-list" id="homeNews"></ul>
+
+          <div style="margin-top:22px; padding-top:16px; border-top:1px solid var(--border);">
+            <span class="section-eyebrow">Academic Service</span>
+            <div id="homeService" style="display:flex; flex-direction:column; gap:10px; margin-top:6px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/data.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      if (window.initHeroGraphCanvas) {
+        window.initHeroGraphCanvas("heroGraphCanvas");
+      }
+
+      try {
+        const [profile, pubData] = await Promise.all([
+          window.SiteData.loadProfile(),
+          window.SiteData.loadPublications()
+        ]);
+        const esc = window.SiteData.escapeHtml;
+        const scholarUrl = window.SiteData.getScholarUrl(profile);
+        const allPubs = pubData.publications || [];
+        const metrics = pubData.scholarMetrics || {};
+
+        const labUrl = profile.labUrl || "https://ai4healthlab.github.io/";
+        document.getElementById("profileName").textContent = profile.name;
+        document.getElementById("profileRole").textContent = profile.role;
+        document.getElementById("profileAffiliation").innerHTML = `<a class="lab-link" href="${esc(labUrl)}" target="_blank" rel="noopener">${esc(profile.lab)}</a> · ${esc(profile.institution)}`;
+        document.getElementById("profileLocation").textContent = profile.location;
+        document.getElementById("heroScholarBtn").href = scholarUrl;
+        document.getElementById("liveScholarPill").href = scholarUrl;
+
+        function formatRichText(text) {
+          let html = esc(text);
+          html = html.replace(
+            /AI4Health Lab/g,
+            `<a class="lab-link" href="${esc(labUrl)}" target="_blank" rel="noopener">AI4Health Lab &#8599;</a>`
+          );
+          const accentPhrases = [
+            "Computers in Biology and Medicine",
+            "Biomedical Signal Processing and Control",
+            "IEEE ICME 2026 (CORE A)",
+            "IEEE ICME (CORE A)",
+            "ACM Computing Surveys",
+            "medical image analysis",
+            "explainable AI (XAI)",
+            "computer vision",
+            "IEEE ISBI 2026",
+            "deep learning",
+            "IEEE ISBI",
+            "DCG-Net",
+            "MDeiT"
+          ];
+          const accentPattern = new RegExp(
+            accentPhrases.map((p) => esc(p).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"),
+            "g"
+          );
+          html = html.replace(accentPattern, (m) => `<span class="hl-accent">${m}</span>`);
+
+          const boldPhrases = [
+            "over five years of university lecturing and teaching experience",
+            "Full Griffith University Postgraduate Research Scholarship",
+            "Ph.D. candidate in Artificial Intelligence",
+            "Euro-Mediterranean University of Fes",
+            "African Union research fellowship",
+            "MSc in Computer Networking",
+            "Griffith University"
+          ];
+          const boldPattern = new RegExp(
+            boldPhrases.map((p) => esc(p).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"),
+            "g"
+          );
+          html = html.replace(boldPattern, (m) => `<strong>${m}</strong>`);
+          return html;
+        }
+
+        document.getElementById("profileBio").innerHTML = (profile.bio || [])
+          .map((p) => `<p>${formatRichText(p)}</p>`)
+          .join("");
+
+        document.getElementById("heroCopyEmailBtn").addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(profile.email);
+            window.showToast(`Copied ${profile.email}`);
+          } catch {
+            window.showToast(profile.email);
+          }
+        });
+
+        const links = profile.links || {};
+        const Icons = window.Icons || {};
+        const socialItems = [
+          { label: "Scholar", icon: Icons.scholar, href: scholarUrl },
+          { label: "ORCID", icon: Icons.orcid, href: links.orcidUrl },
+          { label: "GitHub", icon: Icons.github, href: links.github },
+          { label: "ResearchGate", icon: Icons.researchgate, href: links.researchGate },
+          { label: "Email", icon: Icons.email, href: `mailto:${profile.email}` }
+        ].filter((item) => item.href);
+
+        document.getElementById("profileLinks").innerHTML = socialItems
+          .map(
+            (s) =>
+              `<a class="social-pill" href="${esc(s.href)}" ${s.href.startsWith("mailto:") ? "" : 'target="_blank" rel="noopener"'}>${s.icon || ""}${esc(s.label)}</a>`
+          )
+          .join("");
+
+        // Live Google Scholar dashboard
+        window.SiteData.renderScholarDashboard(
+          document.getElementById("homeScholarDashboard"),
+          pubData,
+          profile,
+          { showExtendedActions: false }
+        );
+
+        // Research Interest cards (clickable to filter Publications by topic)
+        const interestsGrid = document.getElementById("interestsGrid");
+        interestsGrid.innerHTML = (profile.researchInterests || [])
+          .map((item) => {
+            const key = item.topicKey || "all";
+            return `
+              <a class="card interactive-card interest-card" href="/publications/?topic=${encodeURIComponent(key)}" style="color:inherit; display:block;">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                  <h3 style="margin:0;">${esc(item.title)}</h3>
+                  <span style="color:var(--accent); font-size:0.84rem; font-weight:600; flex-shrink:0;">Explore &rarr;</span>
+                </div>
+                <p>${esc(item.description)}</p>
+                <div class="tag-row">
+                  ${(item.tags || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}
+                </div>
+              </a>
+            `;
+          })
+          .join("");
+        if (window.bindSpotlightCards) window.bindSpotlightCards(interestsGrid);
+
+        // Direct Live Google Scholar Featured Publications (defaults to Q1 & CORE A highlights)
+        const pubsContainer = document.getElementById("featuredPubsList");
+        function isTopVenue(pub) {
+          const b = (pub.badge || "").toLowerCase();
+          return b.includes("q1") || b.includes("core a") || b.includes("isbi") || b.includes("acm csur");
+        }
+
+        function renderHomeScholarPubs(mode) {
+          let list = [...allPubs];
+          if (mode === "featured") {
+            list = list.filter(isTopVenue);
+            list.sort((a, b) => {
+              const rank = (p) => {
+                const bdg = (p.badge || "").toLowerCase();
+                if (bdg.includes("core a")) return 4;
+                if (bdg.includes("q1")) return 3;
+                if (bdg.includes("isbi")) return 2;
+                return 1;
+              };
+              return (b.year || 0) - (a.year || 0) || rank(b) - rank(a);
+            });
+          } else if (mode === "cited") {
+            list.sort((a, b) => (b.citations || 0) - (a.citations || 0));
+          } else if (mode === "journal") {
+            list = list.filter((p) => p.type === "journal");
+          } else if (mode === "conference") {
+            list = list.filter((p) => p.type === "conference");
+          }
+
+          const slice = mode === "featured" ? list : list.slice(0, 6);
+          const prefix = mode === "cited" ? "#" : mode === "journal" ? "J" : mode === "conference" ? "C" : "F";
+          pubsContainer.innerHTML = slice
+            .map((pub, i) => window.SiteData.renderPublicationCard(pub, `${prefix}${i + 1}`))
+            .join("");
+          window.SiteData.attachBibtexHandlers(pubsContainer, slice);
+        }
+
+        renderHomeScholarPubs("featured");
+        document.querySelectorAll("#homePubTabs [data-home-pub]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            document.querySelectorAll("#homePubTabs [data-home-pub]").forEach((b) =>
+              b.classList.toggle("active", b === btn)
+            );
+            renderHomeScholarPubs(btn.getAttribute("data-home-pub"));
+          });
+        });
+
+        // Background tabs
+        document.getElementById("homeAppointments").innerHTML = (profile.appointments || [])
+          .map(
+            (ap) => `
+            <div class="timeline-item">
+              <div class="timeline-period">${esc(ap.period)}</div>
+              <div class="timeline-title">${esc(ap.title)}</div>
+              <div class="timeline-org">${esc(ap.organization)} · ${esc(ap.location)}</div>
+              <p class="timeline-desc">${esc(ap.summary)}</p>
+            </div>
+          `
+          )
+          .join("");
+
+        document.getElementById("homeEducation").innerHTML = (profile.education || [])
+          .map(
+            (ed) => `
+            <div class="timeline-item">
+              <div class="timeline-period">${esc(ed.period)}</div>
+              <div class="timeline-title">${esc(ed.degree)}</div>
+              <div class="timeline-org">${esc(ed.institution)} · ${esc(ed.location)}</div>
+              <p class="timeline-desc">${esc(ed.details)}</p>
+            </div>
+          `
+          )
+          .join("");
+
+        document.getElementById("homeGrants").innerHTML = (profile.grants || [])
+          .map(
+            (g) => `
+            <div class="timeline-item">
+              <div class="timeline-period">${esc(g.period)}</div>
+              <div class="timeline-title">${esc(g.title)}</div>
+              <div class="timeline-org">${esc(g.organization)}</div>
+            </div>
+          `
+          )
+          .join("");
+
+        document.getElementById("homeTeachingCerts").innerHTML = (profile.teachingQualifications || [])
+          .map(
+            (q) => `
+            <div class="timeline-item">
+              <div class="timeline-period">${esc(q.year)}</div>
+              <div class="timeline-title">${esc(q.title)}</div>
+              <div class="timeline-org">${esc(q.issuer)}</div>
+            </div>
+          `
+          )
+          .join("");
+
+        document.querySelectorAll("#homeDossierTabs .tab-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const target = btn.getAttribute("data-tab");
+            document.querySelectorAll("#homeDossierTabs .tab-btn").forEach((b) => b.classList.toggle("active", b === btn));
+            ["appointments", "education", "grants", "teaching"].forEach((k) => {
+              document.getElementById(`panel-${k}`).classList.toggle("active", k === target);
+            });
+          });
+        });
+
+        document.getElementById("homeNews").innerHTML = (profile.news || [])
+          .map(
+            (n) => `
+            <li>
+              <span class="news-date">${esc(n.date)}</span>
+              <span>
+                ${n.badge ? `<span class="badge-type badge-highlight" style="margin-right:6px; vertical-align:1px;">${esc(n.badge)}</span>` : ""}${formatRichText(n.text)}
+              </span>
+            </li>
+          `
+          )
+          .join("");
+
+        document.getElementById("homeService").innerHTML = (profile.service || [])
+          .map(
+            (s) => `
+            <div style="font-size:0.89rem; color:var(--ink-secondary);">
+              <strong style="color:var(--ink);">${esc(s.role)}:</strong> ${esc(s.details)}
+            </div>
+          `
+          )
+          .join("");
+      } catch (err) {
+        console.error(err);
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,433 @@
+{
+  "source": "Google Scholar Direct Sync (user=hysM12MAAAAJ)",
+  "scholarId": "hysM12MAAAAJ",
+  "lastSynced": "2026-12-07",
+  "scholarMetrics": {
+    "citations": 460,
+    "citationsRecent": 460,
+    "hIndex": 10,
+    "hIndexRecent": 10,
+    "i10Index": 11,
+    "i10IndexRecent": 11,
+    "sinceYear": 2021,
+    "citationsPerYear": [
+      {
+        "year": 2021,
+        "citations": 8
+      },
+      {
+        "year": 2022,
+        "citations": 34
+      },
+      {
+        "year": 2023,
+        "citations": 47
+      },
+      {
+        "year": 2024,
+        "citations": 77
+      },
+      {
+        "year": 2025,
+        "citations": 137
+      },
+      {
+        "year": 2026,
+        "citations": 153
+      }
+    ],
+    "syncedFromScholar": true
+  },
+  "publications": [
+    {
+      "id": "dagnaw2026_mdeitalightweight",
+      "type": "journal",
+      "featured": true,
+      "year": 2026,
+      "title": "MDeiT: A lightweight and explainable hybrid model for cancer classification in histopathology images",
+      "authors": "GH Dagnaw, Y Zhu, Y Wang, MH Maqsood, X Yin, AWC Liew",
+      "venue": "Biomedical Signal Processing and Control 123, 110620",
+      "badge": "Q1 Journal",
+      "image": "assets/figures/mdeit_gradcam.jpg",
+      "imageCaption": "Fig. 6 from paper (BSPC 2026): Comparison of Grad-CAM visualizations for explainability assessment. (A) Input histopathology images; (B)-(D) Grad-CAM results from MobileNetV2, DeiT-Tiny, and MDeiT; (E) Pathologist-annotated ground truth.",
+      "citations": 1,
+      "abstract": "Proposes MDeiT, a lightweight explainable hybrid CNN and Vision Transformer model for cancer classification in histopathology images.",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:qxL8FJ1GzNcC",
+        "doi": "https://doi.org/10.1016/j.bspc.2026.110620",
+        "pdf": "",
+        "code": "https://github.com/gechhaile/Getamesay-2024/tree/main/Project2_MDeiT"
+      },
+      "bibtex": "@article{dagnaw2026_mdeitalightweight,\n  title={MDeiT: A lightweight and explainable hybrid model for cancer classification in histopathology images},\n  author={GH Dagnaw, Y Zhu, Y Wang, MH Maqsood, X Yin, AWC Liew},\n  journal={Biomedical Signal Processing and Control 123, 110620},\n  year={2026},\n  doi={10.1016/j.bspc.2026.110620}\n}"
+    },
+    {
+      "id": "dagnaw2026_tuberculosisdetectionand",
+      "type": "conference",
+      "featured": false,
+      "year": 2026,
+      "title": "Tuberculosis Detection and Classification Using Convolutional Neural Network and Explainable Artificial Intelligence from Chest X-ray",
+      "authors": "AD Workneh, M El Mouhtadi, GH Dagnaw",
+      "venue": "2026 6th International Conference on Innovative Research in Applied Science …",
+      "badge": "",
+      "citations": 0,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:aqlVkmm33-oC",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@inproceedings{dagnaw2026_tuberculosisdetectionand,\n  title={Tuberculosis Detection and Classification Using Convolutional Neural Network and Explainable Artificial Intelligence from Chest X-ray},\n  author={AD Workneh, M El Mouhtadi, GH Dagnaw},\n  booktitle={2026 6th International Conference on Innovative Research in Applied Science …},\n  year={2026},\n}"
+    },
+    {
+      "id": "dagnaw2026_promptfreelightweight",
+      "type": "conference",
+      "featured": true,
+      "year": 2026,
+      "title": "Prompt-Free Lightweight Sam Adaptation for Histopathology Nuclei Segmentation with Strong Cross-Dataset Generalization",
+      "authors": "MH Maqsood, Y Zhu, A Lam, G Dagnaw, X Yin, A Liew",
+      "venue": "2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI), 1-5",
+      "badge": "IEEE ISBI",
+      "image": "assets/figures/sam_nuclei.png",
+      "imageCaption": "Fig. 1 from paper (arXiv:2603.20326): Frozen SAM image encoder adapted with LoRA layers and lightweight residual decoder blocks for prompt-free nuclei segmentation.",
+      "citations": 0,
+      "abstract": "Presents a prompt-free lightweight adaptation of the Segment Anything Model (SAM) for histopathology nuclei segmentation across datasets.",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:4TOpqqG69KYC",
+        "doi": "https://doi.org/10.1109/ISBI61048.2026.11515728",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@inproceedings{dagnaw2026_promptfreelightweight,\n  title={Prompt-Free Lightweight Sam Adaptation for Histopathology Nuclei Segmentation with Strong Cross-Dataset Generalization},\n  author={MH Maqsood, Y Zhu, A Lam, G Dagnaw, X Yin, A Liew},\n  booktitle={2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI), 1-5},\n  year={2026},\n  doi={10.1109/ISBI61048.2026.11515728}\n}"
+    },
+    {
+      "id": "dagnaw2026_dcgnetdual",
+      "type": "conference",
+      "featured": true,
+      "year": 2026,
+      "title": "DCG-Net: Dual Cross-Attention with Concept-Value Graph Reasoning for Interpretable Medical Diagnosis",
+      "authors": "G Dagnaw, X Yin, MH Maqsood, Y Zhu, AWC Liew",
+      "venue": "ICME",
+      "badge": "CORE A · IEEE ICME",
+      "image": "assets/figures/dcgnet.png",
+      "imageCaption": "Fig. 1 from paper (arXiv:2603.20325): Overview of DCG-Net showing the Concept Dictionary Encoder (CDE), Dual Cross-Attention (DCA), and Parametric Concept Graph (PCG).",
+      "citations": 0,
+      "abstract": "An interpretable medical diagnosis model that uses dual cross-attention for local visual-concept alignment and a parametric concept graph for concept-value reasoning.",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:_kc_bZDykSQC",
+        "doi": "https://doi.org/10.1109/ICME66108.2026.11791965",
+        "pdf": "",
+        "code": "https://github.com/gechhaile/Getamesay-2024/tree/main/Project3_DCGNet"
+      },
+      "bibtex": "@inproceedings{dagnaw2026_dcgnetdual,\n  title={DCG-Net: Dual Cross-Attention with Concept-Value Graph Reasoning for Interpretable Medical Diagnosis},\n  author={G Dagnaw, X Yin, MH Maqsood, Y Zhu, AWC Liew},\n  booktitle={ICME},\n  year={2026},\n  doi={10.1109/ICME66108.2026.11791965}\n}"
+    },
+    {
+      "id": "dagnaw2026_safetymessagedissemination",
+      "type": "journal",
+      "featured": false,
+      "year": 2026,
+      "title": "Safety Message Dissemination Scheme Using Bloom Filter Data Structure–Based Clustering in Vehicular Ad Hoc Networks (VANETs)",
+      "authors": "FB Deressa, F Bayu, GH Dagnaw, DA Tarfa, AM Gejea",
+      "venue": "Journal of Computer Networks and Communications 2026 (1), 3668025",
+      "badge": "",
+      "citations": 0,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:mVmsd5A6BfQC",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2026_safetymessagedissemination,\n  title={Safety Message Dissemination Scheme Using Bloom Filter Data Structure–Based Clustering in Vehicular Ad Hoc Networks (VANETs)},\n  author={FB Deressa, F Bayu, GH Dagnaw, DA Tarfa, AM Gejea},\n  journal={Journal of Computer Networks and Communications 2026 (1), 3668025},\n  year={2026},\n}"
+    },
+    {
+      "id": "dagnaw2025_explainableartificialintelligence",
+      "type": "preprint",
+      "featured": true,
+      "year": 2025,
+      "title": "Explainable artificial intelligence in biomedical image analysis: A comprehensive survey",
+      "authors": "GH Dagnaw, Y Zhu, MH Maqsood, W Yang, X Dong, X Yin, AWC Liew",
+      "venue": "arXiv preprint arXiv:2507.07148",
+      "badge": "Under Review · ACM CSUR",
+      "image": "assets/figures/xai_survey.png",
+      "imageCaption": "Fig. 1 from paper (arXiv:2507.07148): Keyword co-occurrence network of Explainable AI methods and clinical applications across biomedical image analysis.",
+      "citations": 25,
+      "abstract": "A survey of explainable artificial intelligence methods in biomedical imaging, covering visual attribution, concept-based reasoning, multimodal explanations, evaluation protocols, and clinical deployment.",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:ULOm3_A8WrAC",
+        "doi": "https://doi.org/10.48550/arXiv.2507.07148",
+        "pdf": "https://arxiv.org/pdf/2507.07148",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2025_explainableartificialintelligence,\n  title={Explainable artificial intelligence in biomedical image analysis: A comprehensive survey},\n  author={GH Dagnaw, Y Zhu, MH Maqsood, W Yang, X Dong, X Yin, AWC Liew},\n  journal={arXiv preprint arXiv:2507.07148},\n  year={2025},\n  doi={10.48550/arXiv.2507.07148}\n}"
+    },
+    {
+      "id": "dagnaw2025_explainablemultimodalhematology",
+      "type": "journal",
+      "featured": true,
+      "year": 2025,
+      "title": "Explainable multimodal hematology analysis for white blood cell classification and attribute prediction",
+      "authors": "GH Dagnaw, Y Zhu, MH Maqsood, X Yin, AWC Liew",
+      "venue": "Computers in Biology and Medicine 196, 110734",
+      "badge": "Q1 Journal",
+      "image": "assets/figures/hematology.png",
+      "imageCaption": "Fig. 2 from paper (Computers in Biology and Medicine, 2025): Overview of the multimodal visual-language framework for joint WBC classification and morphological attribute prediction.",
+      "citations": 9,
+      "abstract": "A multimodal visual-language method using contrastive embeddings for white blood cell classification and morphological attribute prediction.",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:YOwf2qJgpHMC",
+        "doi": "https://doi.org/10.1016/j.compbiomed.2025.110734",
+        "pdf": "",
+        "code": "https://github.com/gechhaile/Getamesay-2024/tree/main/Project1_WBCMultimodal"
+      },
+      "bibtex": "@article{dagnaw2025_explainablemultimodalhematology,\n  title={Explainable multimodal hematology analysis for white blood cell classification and attribute prediction},\n  author={GH Dagnaw, Y Zhu, MH Maqsood, X Yin, AWC Liew},\n  journal={Computers in Biology and Medicine 196, 110734},\n  year={2025},\n  doi={10.1016/j.compbiomed.2025.110734}\n}"
+    },
+    {
+      "id": "dagnaw2024_skincancerclassification",
+      "type": "journal",
+      "featured": true,
+      "year": 2024,
+      "title": "Skin cancer classification using vision transformers and explainable artificial intelligence",
+      "authors": "GH Dagnaw, M El Mouhtadi, M Mustapha",
+      "venue": "Journal of Medical Artificial Intelligence 7, 14",
+      "badge": "Journal",
+      "citations": 91,
+      "abstract": "Evaluates Vision Transformers (ViT, Swin) and CNN models with Grad-CAM, Grad-CAM++, and Score-CAM for explainable skin cancer classification.",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:MXK_kJrjxJIC",
+        "doi": "https://doi.org/10.21037/jmai-24-6",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2024_skincancerclassification,\n  title={Skin cancer classification using vision transformers and explainable artificial intelligence},\n  author={GH Dagnaw, M El Mouhtadi, M Mustapha},\n  journal={Journal of Medical Artificial Intelligence 7, 14},\n  year={2024},\n  doi={10.21037/jmai-24-6}\n}"
+    },
+    {
+      "id": "dagnaw2024_rsmversusann",
+      "type": "journal",
+      "featured": false,
+      "year": 2024,
+      "title": "RSM versus ANN for modeling and optimization of magnetic adsorbent based on montmorillonite and CoFe2O4",
+      "authors": "YM Desalegn, EA Bekele, GH Dagnaw, SA Marye, YD Reta",
+      "venue": "Applied Water Science 14 (6), 129",
+      "badge": "",
+      "citations": 28,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:Wp0gIr-vW9MC",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2024_rsmversusann,\n  title={RSM versus ANN for modeling and optimization of magnetic adsorbent based on montmorillonite and CoFe2O4},\n  author={YM Desalegn, EA Bekele, GH Dagnaw, SA Marye, YD Reta},\n  journal={Applied Water Science 14 (6), 129},\n  year={2024},\n}"
+    },
+    {
+      "id": "dagnaw2023_towardsexplainableartificial",
+      "type": "conference",
+      "featured": false,
+      "year": 2023,
+      "title": "Towards explainable artificial intelligence for pneumonia and tuberculosis classification from chest X-ray",
+      "authors": "GH Dagnaw, M El Mouthadi",
+      "venue": "2023 International Conference on Information and Communication Technology …",
+      "badge": "IEEE ICT4DA",
+      "citations": 19,
+      "abstract": "Applies explainable deep learning methods to pneumonia and tuberculosis classification from chest X-ray images.",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:0EnyYjriUFMC",
+        "doi": "https://doi.org/10.1109/ICT4DA59526.2023.10302183",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@inproceedings{dagnaw2023_towardsexplainableartificial,\n  title={Towards explainable artificial intelligence for pneumonia and tuberculosis classification from chest X-ray},\n  author={GH Dagnaw, M El Mouthadi},\n  booktitle={2023 International Conference on Information and Communication Technology …},\n  year={2023},\n  doi={10.1109/ICT4DA59526.2023.10302183}\n}"
+    },
+    {
+      "id": "dagnaw2023_deeplearningbased",
+      "type": "journal",
+      "featured": false,
+      "year": 2023,
+      "title": "Deep learning-based idiomatic expression recognition for the Amharic language",
+      "authors": "D Endalie, G Haile, W Taye",
+      "venue": "PLoS One 18 (12), e0295339",
+      "badge": "",
+      "citations": 13,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:YsMSGLbcyi4C",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2023_deeplearningbased,\n  title={Deep learning-based idiomatic expression recognition for the Amharic language},\n  author={D Endalie, G Haile, W Taye},\n  journal={PLoS One 18 (12), e0295339},\n  year={2023},\n}"
+    },
+    {
+      "id": "dagnaw2023_deeplearningbased_12",
+      "type": "journal",
+      "featured": false,
+      "year": 2023,
+      "title": "Deep learning-based pneumonia classification based on respiratory sounds",
+      "authors": "AA Dawud, G Haile",
+      "venue": "Semantic Scholar",
+      "badge": "",
+      "citations": 6,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:hqOjcs7Dif8C",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2023_deeplearningbased_12,\n  title={Deep learning-based pneumonia classification based on respiratory sounds},\n  author={AA Dawud, G Haile},\n  journal={Semantic Scholar},\n  year={2023},\n}"
+    },
+    {
+      "id": "dagnaw2022_deeplearningmodel",
+      "type": "journal",
+      "featured": true,
+      "year": 2022,
+      "title": "Deep learning model for daily rainfall prediction: case study of Jimma, Ethiopia",
+      "authors": "D Endalie, G Haile, W Taye",
+      "venue": "Water Supply 22 (3), 3448-3461",
+      "badge": "",
+      "citations": 123,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:zYLM7Y9cAGgC",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2022_deeplearningmodel,\n  title={Deep learning model for daily rainfall prediction: case study of Jimma, Ethiopia},\n  author={D Endalie, G Haile, W Taye},\n  journal={Water Supply 22 (3), 3448-3461},\n  year={2022},\n}"
+    },
+    {
+      "id": "dagnaw2022_bidirectionallong",
+      "type": "journal",
+      "featured": false,
+      "year": 2022,
+      "title": "Bi-directional long short term memory-gated recurrent unit model for Amharic next word prediction",
+      "authors": "D Endalie, G Haile, W Taye",
+      "venue": "Plos one 17 (8), e0273156",
+      "badge": "",
+      "citations": 27,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:eQOLeE2rZwMC",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2022_bidirectionallong,\n  title={Bi-directional long short term memory-gated recurrent unit model for Amharic next word prediction},\n  author={D Endalie, G Haile, W Taye},\n  journal={Plos one 17 (8), e0273156},\n  year={2022},\n}"
+    },
+    {
+      "id": "dagnaw2022_featureselectionby",
+      "type": "journal",
+      "featured": false,
+      "year": 2022,
+      "title": "Feature selection by integrating document frequency with genetic algorithm for Amharic news document classification",
+      "authors": "D Endalie, G Haile, WT Abebe",
+      "venue": "PeerJ Computer Science 8, e961",
+      "badge": "",
+      "citations": 14,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:Tyk-4Ss8FVUC",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2022_featureselectionby,\n  title={Feature selection by integrating document frequency with genetic algorithm for Amharic news document classification},\n  author={D Endalie, G Haile, WT Abebe},\n  journal={PeerJ Computer Science 8, e961},\n  year={2022},\n}"
+    },
+    {
+      "id": "dagnaw2022_developmentofhybrid",
+      "type": "journal",
+      "featured": false,
+      "year": 2022,
+      "title": "Development of hybrid baseflow prediction model by integrating analytical method with deep learning",
+      "authors": "WT Abebe, D Endalie, G Haile",
+      "venue": "Sustainable Water Resources Management 8 (4), 97",
+      "badge": "",
+      "citations": 4,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:UebtZRa9Y70C",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2022_developmentofhybrid,\n  title={Development of hybrid baseflow prediction model by integrating analytical method with deep learning},\n  author={WT Abebe, D Endalie, G Haile},\n  journal={Sustainable Water Resources Management 8 (4), 97},\n  year={2022},\n}"
+    },
+    {
+      "id": "dagnaw2021_4g5g6g",
+      "type": "journal",
+      "featured": true,
+      "year": 2021,
+      "title": "4G, 5G, 6G, 7G and Future Mobile Technologies",
+      "authors": "E Mihret, G Haile",
+      "venue": "J Comp Sci Info Technol 9 (2), 75",
+      "badge": "",
+      "citations": 49,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:UeHWp8X0CEIC",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2021_4g5g6g,\n  title={4G, 5G, 6G, 7G and Future Mobile Technologies},\n  author={E Mihret, G Haile},\n  journal={J Comp Sci Info Technol 9 (2), 75},\n  year={2021},\n}"
+    },
+    {
+      "id": "dagnaw2021_automatedamharicnews",
+      "type": "journal",
+      "featured": true,
+      "year": 2021,
+      "title": "Automated Amharic news categorization using deep learning models",
+      "authors": "D Endalie, G Haile",
+      "venue": "Computational intelligence and neuroscience 2021 (1), 3774607",
+      "badge": "",
+      "citations": 37,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:IjCSPb-OGe4C",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2021_automatedamharicnews,\n  title={Automated Amharic news categorization using deep learning models},\n  author={D Endalie, G Haile},\n  journal={Computational intelligence and neuroscience 2021 (1), 3774607},\n  year={2021},\n}"
+    },
+    {
+      "id": "dagnaw2021_hybridfeatureselection",
+      "type": "journal",
+      "featured": false,
+      "year": 2021,
+      "title": "Hybrid feature selection for Amharic news document classification",
+      "authors": "D Endalie, G Haile",
+      "venue": "Mathematical Problems in Engineering 2021 (1), 5516262",
+      "badge": "",
+      "citations": 10,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:qjMakFHDy7sC",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2021_hybridfeatureselection,\n  title={Hybrid feature selection for Amharic news document classification},\n  author={D Endalie, G Haile},\n  journal={Mathematical Problems in Engineering 2021 (1), 5516262},\n  year={2021},\n}"
+    },
+    {
+      "id": "dagnaw2019_laneidbased",
+      "type": "journal",
+      "featured": false,
+      "year": 2019,
+      "title": "Lane Id based Selective Emergency Message Forwarding Scheme for VANET",
+      "authors": "G Haile, D Yohannes, K Ababu",
+      "venue": "ijcna 6 (4), 65-72",
+      "badge": "",
+      "citations": 4,
+      "abstract": "",
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:u5HHmVD_uO8C",
+        "doi": "",
+        "pdf": "",
+        "code": ""
+      },
+      "bibtex": "@article{dagnaw2019_laneidbased,\n  title={Lane Id based Selective Emergency Message Forwarding Scheme for VANET},\n  author={G Haile, D Yohannes, K Ababu},\n  journal={ijcna 6 (4), 65-72},\n  year={2019},\n}"
+    }
+  ]
+}

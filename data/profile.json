@@ -1,0 +1,308 @@
+{
+  "name": "Getamesay Haile Dagnaw",
+  "initials": "GD",
+  "role": "Ph.D. Candidate in Artificial Intelligence · Computer Vision, Medical Imaging & Deep Learning Researcher",
+  "lab": "AI4Health Lab",
+  "labUrl": "https://ai4healthlab.github.io/",
+  "department": "School of Information and Communication Technology",
+  "institution": "Griffith University",
+  "location": "Southport, Gold Coast, QLD, Australia",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/24895632?v=4",
+  "email": "getamesay.dagnaw@griffithuni.edu.au",
+  "altEmail": "getamesay0923@gmail.com",
+  "website": "https://gechhaile.github.io",
+  "cvPdfPath": "assets/cv/Getamesay_Haile_Dagnaw_CV.pdf",
+  "cvUpdated": "Updated 2026",
+  "bio": [
+    "I am a Ph.D. candidate in Artificial Intelligence at the AI4Health Lab, School of Information and Communication Technology, Griffith University, Australia. My research is in computer vision, medical image analysis, deep learning, and explainable AI (XAI). I work on interpretable and multimodal models for clinical imaging tasks across histopathology, hematology, dermatology, and chest X-rays.",
+    "My papers have appeared in Computers in Biology and Medicine, Biomedical Signal Processing and Control, IEEE ICME (CORE A), and IEEE ISBI. Before starting my Ph.D., I worked as an AI researcher at the Euro-Mediterranean University of Fes in Morocco under an African Union research fellowship. I also hold an MSc in Computer Networking and have over five years of university lecturing and teaching experience."
+  ],
+  "shortTagline": "Ph.D. Candidate in AI working on computer vision, medical image analysis, deep learning, and explainable AI.",
+  "links": {
+    "github": "https://github.com/gechhaile",
+    "googleScholarId": "hysM12MAAAAJ",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=hysM12MAAAAJ&hl=en",
+    "orcid": "0000-0003-4580-3133",
+    "orcidUrl": "https://orcid.org/0000-0003-4580-3133",
+    "researchGate": "https://www.researchgate.net/profile/Getamesay-Dagnaw",
+    "scopusId": "57222516709"
+  },
+  "researchInterests": [
+    {
+      "topicKey": "xai",
+      "title": "Explainable AI & Concept Reasoning",
+      "description": "Concept bottleneck models, concept-value graph reasoning (DCG-Net), and visual attribution methods for interpretable medical diagnosis.",
+      "tags": [
+        "XAI",
+        "Concept Graphs",
+        "Causal Grounding",
+        "Interpretability"
+      ]
+    },
+    {
+      "topicKey": "medical",
+      "title": "Medical Image Analysis",
+      "description": "Deep learning models for histopathology cancer classification, white blood cell analysis, skin lesion diagnosis, and chest X-ray screening.",
+      "tags": [
+        "Histopathology",
+        "Hematology",
+        "Dermatology",
+        "Chest X-Ray"
+      ]
+    },
+    {
+      "topicKey": "multimodal",
+      "title": "Multimodal & Foundation Models",
+      "description": "Vision-language models (CLIP), lightweight SAM adaptation for nuclei segmentation, and hybrid CNN and Vision Transformer models.",
+      "tags": [
+        "Vision-Language",
+        "SAM Adaptation",
+        "ViT / MDeiT",
+        "Multimodal"
+      ]
+    },
+    {
+      "topicKey": "applied",
+      "title": "Applied Deep Learning, NLP & Networks",
+      "description": "Deep learning for low-resource Amharic NLP, rainfall and baseflow prediction, and vehicular networking (VANETs).",
+      "tags": [
+        "Deep Learning",
+        "Amharic NLP",
+        "VANETs & IoT",
+        "Forecasting"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Doctor of Philosophy (PhD) in Artificial Intelligence",
+      "institution": "Griffith University, School of ICT (AI4Health Lab)",
+      "location": "Queensland, Australia",
+      "period": "2024 – Present",
+      "details": "Thesis: Explainable Artificial Intelligence for Biomedical Image Analysis (Expected submission: Feb 2027). Supervisors: Prof. Alan Wee-Chung Liew, Dr Yanming Zhu. Full Griffith University Postgraduate Research Scholarship."
+    },
+    {
+      "degree": "Master of Science (MSc) in Computer Networking",
+      "institution": "Jimma University",
+      "location": "Jimma, Ethiopia",
+      "period": "2015 – 2017",
+      "details": "Specialized in computer networking, network modeling, and distributed communication systems."
+    },
+    {
+      "degree": "Bachelor of Science (BSc) in Information Technology",
+      "institution": "Jimma University",
+      "location": "Jimma, Ethiopia",
+      "period": "2011 – 2015",
+      "details": "Foundations in computer science, systems engineering, and software development."
+    }
+  ],
+  "appointments": [
+    {
+      "title": "PhD Researcher & Sessional Academic (Workshop Facilitator)",
+      "organization": "Griffith University (AI4Health Lab · School of ICT)",
+      "location": "Gold Coast, Australia",
+      "period": "2024 – Present",
+      "summary": "Conducting doctoral research on interpretable medical AI and facilitating workshops/tutorials for 1013ICT Mathematics for Computer Science (Trimester 2, 2025 & 2026)."
+    },
+    {
+      "title": "AI Researcher (African Union Research Fellowship)",
+      "organization": "Euro-Mediterranean University of Fes (UEMF)",
+      "location": "Fes, Morocco",
+      "period": "2022 – 2024",
+      "summary": "Developed and benchmarked Vision Transformer and explainable AI models for medical imaging under a competitive African Union research fellowship."
+    },
+    {
+      "title": "Lecturer (Full-Time Academic & Course Coordinator)",
+      "organization": "Jimma Institute of Technology, Jimma University",
+      "location": "Jimma, Ethiopia",
+      "period": "2017 – 2022",
+      "summary": "Coordinated and lectured Computer Networking, Cybersecurity, Network Simulation & Modelling (Cisco Packet Tracer, NS2, OMNeT++), Operating Systems, Systems Analysis & Design, and Programming; supervised BSc & MSc projects."
+    },
+    {
+      "title": "Graduate Assistant",
+      "organization": "Jimma Institute of Technology, Jimma University",
+      "location": "Jimma, Ethiopia",
+      "period": "2015 – 2017",
+      "summary": "Facilitated undergraduate CS and IT laboratories, tutorials, and coursework assessment."
+    }
+  ],
+  "teachingQualifications": [
+    {
+      "year": "2019",
+      "title": "Introduction to IoT; Introduction to Cyber Security",
+      "issuer": "Cisco Instructor Training Center"
+    },
+    {
+      "year": "2015",
+      "title": "Higher Diploma in Teaching Methodology & Learning Assessment",
+      "issuer": "Jimma University"
+    },
+    {
+      "year": "2021",
+      "title": "Python for Data Science; Data Science with Python; Deep Learning Fundamentals",
+      "issuer": "Cognitive Class"
+    }
+  ],
+  "grants": [
+    {
+      "period": "2024 – 2027",
+      "title": "Full Griffith University Postgraduate Research Scholarship",
+      "organization": "Griffith University, Australia"
+    },
+    {
+      "period": "2022 – 2024",
+      "title": "Full African Union Research Scholarship",
+      "organization": "Euro-Mediterranean University of Fes, Morocco"
+    },
+    {
+      "period": "2021 – 2022",
+      "title": "Jimma University Mega Research Fund (Co-Investigator)",
+      "organization": "Jimma University, Ethiopia"
+    }
+  ],
+  "service": [
+    {
+      "role": "Peer Reviewer",
+      "details": "Manuscript reviewer for International Journal of Medical Informatics (2024 – Present)."
+    },
+    {
+      "role": "Undergraduate & Project Supervision",
+      "details": "Supervised final-year undergraduate and masters projects in computer science and networking at Jimma Institute of Technology (2017 – 2022)."
+    },
+    {
+      "role": "Academic Governance",
+      "details": "Member of departmental curriculum and academic quality committees contributing to computing syllabus revision at Jimma Institute of Technology (2017 – 2022)."
+    }
+  ],
+  "referees": [
+    {
+      "name": "Professor Alan Wee-Chung Liew",
+      "role": "Principal PhD Supervisor",
+      "affiliation": "School of Information and Communication Technology, Griffith University, Australia",
+      "email": "a.liew@griffith.edu.au"
+    },
+    {
+      "name": "Dr Yanming Zhu",
+      "role": "Co-Supervisor",
+      "affiliation": "School of Information and Communication Technology, Griffith University, Australia",
+      "email": "yanming.zhu@griffith.edu.au"
+    },
+    {
+      "name": "Kebebew Ababu Yitayih",
+      "role": "Former Department Head / Senior Colleague",
+      "affiliation": "Jimma Institute of Technology, Jimma University, Ethiopia",
+      "email": "kebebew.ababu@ju.edu.et"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026",
+      "badge": "CORE A",
+      "text": "Our paper DCG-Net (Dual Cross-Attention with Concept-Value Graph Reasoning for Interpretable Medical Diagnosis) was accepted at IEEE ICME 2026 (CORE A)."
+    },
+    {
+      "date": "2026",
+      "badge": "Q1 Journal",
+      "text": "Our paper MDeiT on lightweight explainable histopathology cancer classification was published in Biomedical Signal Processing and Control (Q1, Vol. 123)."
+    },
+    {
+      "date": "2026",
+      "badge": "IEEE ISBI",
+      "text": "Our paper on prompt-free lightweight SAM adaptation for histopathology nuclei segmentation was accepted at IEEE ISBI 2026."
+    },
+    {
+      "date": "2025-2026",
+      "text": "Working as a Sessional Academic (Workshop Facilitator) for 1013ICT Mathematics for Computer Science at Griffith University."
+    },
+    {
+      "date": "2025",
+      "badge": "Q1",
+      "text": "Explainable multimodal hematology analysis was published in Computers in Biology and Medicine (Q1), and our biomedical XAI survey was submitted to ACM Computing Surveys."
+    },
+    {
+      "date": "2024",
+      "text": "Awarded a Full Griffith University Postgraduate Research Scholarship to start my Ph.D. in AI. Our skin cancer ViT and XAI paper was published in JMAI."
+    }
+  ],
+  "skills": {
+    "AI, ML & Health Informatics": [
+      "PyTorch",
+      "TensorFlow",
+      "Keras",
+      "Hugging Face",
+      "MONAI",
+      "scikit-learn",
+      "Explainable AI",
+      "Vision Transformers",
+      "Multimodal Learning"
+    ],
+    "Networking, IoT & Security": [
+      "Computer Networking",
+      "Cybersecurity",
+      "IoT Fundamentals",
+      "Cisco Packet Tracer",
+      "NS2",
+      "OMNeT++",
+      "Linux / HPC Clusters"
+    ],
+    "Programming & Academic Tools": [
+      "Python",
+      "C++",
+      "Java",
+      "PHP",
+      "SQL",
+      "Git / GitHub",
+      "LaTeX"
+    ]
+  },
+  "researchThemes": [
+    {
+      "title": "DCG-Net: Dual Cross-Attention & Concept-Value Graph Reasoning",
+      "category": "IEEE ICME 2026 (CORE A) · Concept-Based XAI",
+      "summary": "An interpretable medical diagnosis model that combines dual cross-attention for local visual-concept alignment with a parametric concept graph to model clinical attribute relationships.",
+      "highlights": [
+        "Accepted at IEEE ICME 2026 (CORE A), doi:10.1109/ICME66108.2026.11791965",
+        "Aligns image regions with clinical concept-value prototypes",
+        "Evaluated on skin lesion diagnosis and white blood cell morphology"
+      ],
+      "paperQuery": "DCG-Net",
+      "repoUrl": "https://github.com/gechhaile/Getamesay-2024/tree/main/Project3_DCGNet"
+    },
+    {
+      "title": "MDeiT & Prompt-Free SAM Adaptation for Histopathology",
+      "category": "BSPC 2026 (Q1) · IEEE ISBI 2026",
+      "summary": "Lightweight explainable hybrid CNN and Vision Transformer models (MDeiT) for cancer classification in histopathology, together with prompt-free SAM adaptation for cross-dataset nuclei segmentation.",
+      "highlights": [
+        "MDeiT published in Biomedical Signal Processing and Control, Vol. 123 (2026)",
+        "Prompt-free SAM adaptation accepted at IEEE ISBI 2026",
+        "Designed for generalization across datasets with low parameter cost"
+      ],
+      "paperQuery": "histopathology",
+      "repoUrl": "https://github.com/gechhaile/Getamesay-2024/tree/main/Project2_MDeiT"
+    },
+    {
+      "title": "Explainable Multimodal Hematology Analysis",
+      "category": "Computers in Biology & Medicine (Q1, 2025)",
+      "summary": "A visual-language embedding method for joint white blood cell (WBC) classification and morphological attribute prediction.",
+      "highlights": [
+        "Published in Computers in Biology and Medicine, Vol. 196, 110734 (2025)",
+        "Predicts both cell class and morphological attributes together",
+        "Connects microscopy image features with clinical attribute descriptions"
+      ],
+      "paperQuery": "hematology",
+      "repoUrl": "https://github.com/gechhaile/Getamesay-2024/tree/main/Project1_WBCMultimodal"
+    },
+    {
+      "title": "Explainable AI in Biomedical Image Analysis: A Comprehensive Survey",
+      "category": "Under Review · ACM Computing Surveys",
+      "summary": "A survey covering ante-hoc, post-hoc, concept-based, and multimodal XAI methods, evaluation metrics, and open clinical problems across medical imaging modalities.",
+      "highlights": [
+        "Preprint available at arXiv:2507.07148; under review at ACM Computing Surveys",
+        "Covers dermoscopy, histopathology, hematology, and radiology",
+        "Reviews evaluation protocols and practical challenges for clinical use"
+      ],
+      "paperQuery": "Comprehensive Survey",
+      "repoUrl": "https://github.com/gechhaile"
+    }
+  ]
+}
