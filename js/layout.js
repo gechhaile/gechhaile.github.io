@@ -264,7 +264,18 @@
       footerHost.innerHTML = `
         <footer class="site-footer">
           <div class="container footer-inner">
-            <div>&copy; ${year} Getamesay Haile Dagnaw · <a class="lab-link" href="https://ai4healthlab.github.io/" target="_blank" rel="noopener">AI4Health Lab</a>, Griffith University</div>
+            <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+              <span>&copy; ${year} Getamesay Haile Dagnaw · <a class="lab-link" href="https://ai4healthlab.github.io/" target="_blank" rel="noopener">AI4Health Lab</a>, Griffith University</span>
+              <span title="Site visits (today / total)" style="display:inline-flex; align-items:center;">
+                <img
+                  src="https://hits.sh/gechhaile.github.io.svg?style=flat-square&label=Visits&color=1d4ed8&labelColor=334155"
+                  alt="Site visits"
+                  loading="lazy"
+                  style="height:20px; border-radius:4px;"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://visitor-badge.laobi.icu/badge?page_id=gechhaile.github.io&left_text=Visits';}else{this.parentElement.style.display='none';}"
+                />
+              </span>
+            </div>
             <div class="footer-links">
               <a href="/">About</a>
               <a href="/publications/">Publications</a>
