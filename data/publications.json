@@ -1,10 +1,10 @@
 {
   "source": "Google Scholar Direct Sync (user=hysM12MAAAAJ)",
   "scholarId": "hysM12MAAAAJ",
-  "lastSynced": "2026-12-07",
+  "lastSynced": "2026-12-20",
   "scholarMetrics": {
-    "citations": 460,
-    "citationsRecent": 460,
+    "citations": 461,
+    "citationsRecent": 461,
     "hIndex": 10,
     "hIndexRecent": 10,
     "i10Index": 11,
@@ -29,11 +29,11 @@
       },
       {
         "year": 2025,
-        "citations": 137
+        "citations": 135
       },
       {
         "year": 2026,
-        "citations": 153
+        "citations": 156
       }
     ],
     "syncedFromScholar": true
@@ -48,8 +48,6 @@
       "authors": "GH Dagnaw, Y Zhu, Y Wang, MH Maqsood, X Yin, AWC Liew",
       "venue": "Biomedical Signal Processing and Control 123, 110620",
       "badge": "Q1 Journal",
-      "image": "assets/figures/mdeit_gradcam.jpg",
-      "imageCaption": "Fig. 6 from paper (BSPC 2026): Comparison of Grad-CAM visualizations for explainability assessment. (A) Input histopathology images; (B)-(D) Grad-CAM results from MobileNetV2, DeiT-Tiny, and MDeiT; (E) Pathologist-annotated ground truth.",
       "citations": 1,
       "abstract": "Proposes MDeiT, a lightweight explainable hybrid CNN and Vision Transformer model for cancer classification in histopathology images.",
       "links": {
@@ -58,7 +56,9 @@
         "pdf": "",
         "code": "https://github.com/gechhaile/Getamesay-2024/tree/main/Project2_MDeiT"
       },
-      "bibtex": "@article{dagnaw2026_mdeitalightweight,\n  title={MDeiT: A lightweight and explainable hybrid model for cancer classification in histopathology images},\n  author={GH Dagnaw, Y Zhu, Y Wang, MH Maqsood, X Yin, AWC Liew},\n  journal={Biomedical Signal Processing and Control 123, 110620},\n  year={2026},\n  doi={10.1016/j.bspc.2026.110620}\n}"
+      "bibtex": "@article{dagnaw2026_mdeitalightweight,\n  title={MDeiT: A lightweight and explainable hybrid model for cancer classification in histopathology images},\n  author={GH Dagnaw, Y Zhu, Y Wang, MH Maqsood, X Yin, AWC Liew},\n  journal={Biomedical Signal Processing and Control 123, 110620},\n  year={2026},\n  doi={10.1016/j.bspc.2026.110620}\n}",
+      "image": "assets/figures/mdeit_gradcam.jpg",
+      "imageCaption": "Fig. 6 from paper (BSPC 2026): Comparison of Grad-CAM visualizations for explainability assessment. (A) Input histopathology images; (B)-(D) Grad-CAM results from MobileNetV2, DeiT-Tiny, and MDeiT; (E) Pathologist-annotated ground truth."
     },
     {
       "id": "dagnaw2026_tuberculosisdetectionand",
@@ -88,8 +88,6 @@
       "authors": "MH Maqsood, Y Zhu, A Lam, G Dagnaw, X Yin, A Liew",
       "venue": "2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI), 1-5",
       "badge": "IEEE ISBI",
-      "image": "assets/figures/sam_nuclei.png",
-      "imageCaption": "Fig. 1 from paper (arXiv:2603.20326): Frozen SAM image encoder adapted with LoRA layers and lightweight residual decoder blocks for prompt-free nuclei segmentation.",
       "citations": 0,
       "abstract": "Presents a prompt-free lightweight adaptation of the Segment Anything Model (SAM) for histopathology nuclei segmentation across datasets.",
       "links": {
@@ -98,7 +96,9 @@
         "pdf": "",
         "code": ""
       },
-      "bibtex": "@inproceedings{dagnaw2026_promptfreelightweight,\n  title={Prompt-Free Lightweight Sam Adaptation for Histopathology Nuclei Segmentation with Strong Cross-Dataset Generalization},\n  author={MH Maqsood, Y Zhu, A Lam, G Dagnaw, X Yin, A Liew},\n  booktitle={2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI), 1-5},\n  year={2026},\n  doi={10.1109/ISBI61048.2026.11515728}\n}"
+      "bibtex": "@inproceedings{dagnaw2026_promptfreelightweight,\n  title={Prompt-Free Lightweight Sam Adaptation for Histopathology Nuclei Segmentation with Strong Cross-Dataset Generalization},\n  author={MH Maqsood, Y Zhu, A Lam, G Dagnaw, X Yin, A Liew},\n  booktitle={2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI), 1-5},\n  year={2026},\n  doi={10.1109/ISBI61048.2026.11515728}\n}",
+      "image": "assets/figures/sam_nuclei.png",
+      "imageCaption": "Fig. 1 from paper (arXiv:2603.20326): Frozen SAM image encoder adapted with LoRA layers and lightweight residual decoder blocks for prompt-free nuclei segmentation."
     },
     {
       "id": "dagnaw2026_dcgnetdual",
@@ -109,8 +109,6 @@
       "authors": "G Dagnaw, X Yin, MH Maqsood, Y Zhu, AWC Liew",
       "venue": "ICME",
       "badge": "CORE A · IEEE ICME",
-      "image": "assets/figures/dcgnet.png",
-      "imageCaption": "Fig. 1 from paper (arXiv:2603.20325): Overview of DCG-Net showing the Concept Dictionary Encoder (CDE), Dual Cross-Attention (DCA), and Parametric Concept Graph (PCG).",
       "citations": 0,
       "abstract": "An interpretable medical diagnosis model that uses dual cross-attention for local visual-concept alignment and a parametric concept graph for concept-value reasoning.",
       "links": {
@@ -119,7 +117,9 @@
         "pdf": "",
         "code": "https://github.com/gechhaile/Getamesay-2024/tree/main/Project3_DCGNet"
       },
-      "bibtex": "@inproceedings{dagnaw2026_dcgnetdual,\n  title={DCG-Net: Dual Cross-Attention with Concept-Value Graph Reasoning for Interpretable Medical Diagnosis},\n  author={G Dagnaw, X Yin, MH Maqsood, Y Zhu, AWC Liew},\n  booktitle={ICME},\n  year={2026},\n  doi={10.1109/ICME66108.2026.11791965}\n}"
+      "bibtex": "@inproceedings{dagnaw2026_dcgnetdual,\n  title={DCG-Net: Dual Cross-Attention with Concept-Value Graph Reasoning for Interpretable Medical Diagnosis},\n  author={G Dagnaw, X Yin, MH Maqsood, Y Zhu, AWC Liew},\n  booktitle={ICME},\n  year={2026},\n  doi={10.1109/ICME66108.2026.11791965}\n}",
+      "image": "assets/figures/dcgnet.png",
+      "imageCaption": "Fig. 1 from paper (arXiv:2603.20325): Overview of DCG-Net showing the Concept Dictionary Encoder (CDE), Dual Cross-Attention (DCA), and Parametric Concept Graph (PCG)."
     },
     {
       "id": "dagnaw2026_safetymessagedissemination",
@@ -149,8 +149,6 @@
       "authors": "GH Dagnaw, Y Zhu, MH Maqsood, W Yang, X Dong, X Yin, AWC Liew",
       "venue": "arXiv preprint arXiv:2507.07148",
       "badge": "Under Review · ACM CSUR",
-      "image": "assets/figures/xai_survey.png",
-      "imageCaption": "Fig. 1 from paper (arXiv:2507.07148): Keyword co-occurrence network of Explainable AI methods and clinical applications across biomedical image analysis.",
       "citations": 25,
       "abstract": "A survey of explainable artificial intelligence methods in biomedical imaging, covering visual attribution, concept-based reasoning, multimodal explanations, evaluation protocols, and clinical deployment.",
       "links": {
@@ -159,7 +157,9 @@
         "pdf": "https://arxiv.org/pdf/2507.07148",
         "code": ""
       },
-      "bibtex": "@article{dagnaw2025_explainableartificialintelligence,\n  title={Explainable artificial intelligence in biomedical image analysis: A comprehensive survey},\n  author={GH Dagnaw, Y Zhu, MH Maqsood, W Yang, X Dong, X Yin, AWC Liew},\n  journal={arXiv preprint arXiv:2507.07148},\n  year={2025},\n  doi={10.48550/arXiv.2507.07148}\n}"
+      "bibtex": "@article{dagnaw2025_explainableartificialintelligence,\n  title={Explainable artificial intelligence in biomedical image analysis: A comprehensive survey},\n  author={GH Dagnaw, Y Zhu, MH Maqsood, W Yang, X Dong, X Yin, AWC Liew},\n  journal={arXiv preprint arXiv:2507.07148},\n  year={2025},\n  doi={10.48550/arXiv.2507.07148}\n}",
+      "image": "assets/figures/xai_survey.png",
+      "imageCaption": "Fig. 1 from paper (arXiv:2507.07148): Keyword co-occurrence network of Explainable AI methods and clinical applications across biomedical image analysis."
     },
     {
       "id": "dagnaw2025_explainablemultimodalhematology",
@@ -170,8 +170,6 @@
       "authors": "GH Dagnaw, Y Zhu, MH Maqsood, X Yin, AWC Liew",
       "venue": "Computers in Biology and Medicine 196, 110734",
       "badge": "Q1 Journal",
-      "image": "assets/figures/hematology.png",
-      "imageCaption": "Fig. 2 from paper (Computers in Biology and Medicine, 2025): Overview of the multimodal visual-language framework for joint WBC classification and morphological attribute prediction.",
       "citations": 9,
       "abstract": "A multimodal visual-language method using contrastive embeddings for white blood cell classification and morphological attribute prediction.",
       "links": {
@@ -180,7 +178,9 @@
         "pdf": "",
         "code": "https://github.com/gechhaile/Getamesay-2024/tree/main/Project1_WBCMultimodal"
       },
-      "bibtex": "@article{dagnaw2025_explainablemultimodalhematology,\n  title={Explainable multimodal hematology analysis for white blood cell classification and attribute prediction},\n  author={GH Dagnaw, Y Zhu, MH Maqsood, X Yin, AWC Liew},\n  journal={Computers in Biology and Medicine 196, 110734},\n  year={2025},\n  doi={10.1016/j.compbiomed.2025.110734}\n}"
+      "bibtex": "@article{dagnaw2025_explainablemultimodalhematology,\n  title={Explainable multimodal hematology analysis for white blood cell classification and attribute prediction},\n  author={GH Dagnaw, Y Zhu, MH Maqsood, X Yin, AWC Liew},\n  journal={Computers in Biology and Medicine 196, 110734},\n  year={2025},\n  doi={10.1016/j.compbiomed.2025.110734}\n}",
+      "image": "assets/figures/hematology.png",
+      "imageCaption": "Fig. 2 from paper (Computers in Biology and Medicine, 2025): Overview of the multimodal visual-language framework for joint WBC classification and morphological attribute prediction."
     },
     {
       "id": "dagnaw2024_skincancerclassification",
@@ -191,7 +191,7 @@
       "authors": "GH Dagnaw, M El Mouhtadi, M Mustapha",
       "venue": "Journal of Medical Artificial Intelligence 7, 14",
       "badge": "Journal",
-      "citations": 91,
+      "citations": 92,
       "abstract": "Evaluates Vision Transformers (ViT, Swin) and CNN models with Grad-CAM, Grad-CAM++, and Score-CAM for explainable skin cancer classification.",
       "links": {
         "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hysM12MAAAAJ&pagesize=100&citation_for_view=hysM12MAAAAJ:MXK_kJrjxJIC",
